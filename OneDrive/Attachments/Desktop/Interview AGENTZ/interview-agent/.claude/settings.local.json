@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/run_migrations.py:*)",
+      "Bash(python run_transcript_collector.py:*)",
+      "Bash(python run_dataset_collection.py:*)",
+      "Bash(python run_collector.py:*)"
+    ]
+  }
+}

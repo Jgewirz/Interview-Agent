@@ -1,0 +1,42 @@
+# Interview Agent - Python Dependencies
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Database
+asyncpg==0.29.0
+python-dotenv==1.0.0
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# OpenAI Integration
+openai==1.12.0
+
+# HTTP Client
+httpx==0.26.0
+
+# Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Redis (optional caching)
+redis==5.0.1
+
+# Data Collection
+youtube-transcript-api==0.6.2
+google-api-python-client==2.111.0
+datasets==2.16.1  # HuggingFace datasets
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+
+# Development
+black==24.1.1
+isort==5.13.2
